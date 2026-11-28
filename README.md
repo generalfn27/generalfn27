@@ -1,20 +1,41 @@
-## Hi there 👋
+# Hi, I’m Felix
 
-# 💫 About Me:
-🔭 I’m currently working on Java projects.<br>👯 I’m looking to collaborate on Java projects of others.<br>🤝 I’m looking for help with Projects I can earn.<br>🌱 I’m currently learning Java and C.<br>💬 Ask me about nothing.<br>⚡ Fun fact: I start IT not to be a programmer, but I enjoy the process.
+I got into IT and found that I enjoyed building software. I’m drawn to
+the point where a model becomes part of an application: a desktop tool
+that can process audio offline, a field map that gives an image prediction
+context, or a tool that helps someone decide what to do next.
 
+## Interests
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white)  ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=generalfn27&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=generalfn27&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=generalfn27&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- **Deep learning and applied machine learning** — audio denoising, computer
+  vision, and local inference.
+- **Software systems** — desktop and mobile applications, offline workflows,
+  and interactive maps.
+- **Game modding** — scripting encounters, designing crowd behavior, and
+  building in-game tools for players.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=generalfn27&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Selected Projects
 
----
-[![](https://visitcount.itsvg.in/api?id=generalfn27&icon=10&color=0)](https://visitcount.itsvg.in)
+- **HushNoise** — A Windows desktop project exploring local audio denoising.
+  It combines C++ and JUCE for audio processing with DeepFilterNet running
+  through ONNX Runtime on the CPU.
+- **PureBoll** — A computer vision and field-mapping project for cotton.
+  It uses images to identify cotton boll growth stages and assess quality,
+  then places detections on a GIS map so observations can be reviewed by location.
+- **LIGTAS** — A disaster reporting and response application. I contributed
+  to the random forest model and the interactive Leaflet map, which brings
+  incident reports and evacuation locations into a single view.
+- **SIAA WOLP** — A mobile employee management and logistics application for
+  trucking and delivery operations. It brings attendance, staff scheduling,
+  fleet coordination, and route planning into one place.
+- **Night City Riots** — A Cyberpunk 2077 mod that stages rallies and crowd
+  encounters. Its in-game panel lets players select events and get directions
+  to the encounter locations.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Personal Tech Stack
+
+- **Languages** — C++, Python, TypeScript, Kotlin, Java
+- **Machine learning and audio** — PyTorch, ONNX Runtime, JUCE
+- **App development** — React, FastAPI, Electron, Jetpack Compose
+- **Data and mapping** — Supabase (PostgreSQL), Leaflet, TomTom Maps
+- **Game modding** — Cyber Engine Tweaks, WolvenKit
